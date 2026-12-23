@@ -22,4 +22,6 @@ For my personal implementation and real-world setup (keymaps, workflows, and con
 
 ## Software
 
+- [ergonomic-desk-calculator](https://github.com/shashank42/ergonomic-desk-calculator) — Open-source (MIT) JS/TS module, CLI, and Swift utility + [interactive web calculator](https://upwiseposture.com/tools/ergonomic-height-calculator.html) for sitting desk, chair, monitor, standing desk, and kitchen counter heights (ANSI/HFES 100, BIFMA G1, OSHA)
 - [stretchly](https://github.com/hovancik/stretchly) — App that reminds you to take breaks when working on your computer
+- [UpWise Microbreak Timer](https://upwiseposture.com/tools/microbreak-timer.html) — Free, no-login browser break timer (20/30/40 min) with rotating 60-second desk reset drills
